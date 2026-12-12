@@ -1,11 +1,9 @@
 ---
 layout: project
-title: Engineering Ethics Project
+title: Engineering Ethics Project: Analysis of Boeing 737 MAX Accidents
 description: MAE 4300 Final Project
 image: /assets/images/boeing.jpg
 ---
-
-# Engineering Ethics Beyond Regulatory Compliance: An Analysis of the Boeing 737 MAX Crisis
 
 *Julie Nam, jsn77*
 
