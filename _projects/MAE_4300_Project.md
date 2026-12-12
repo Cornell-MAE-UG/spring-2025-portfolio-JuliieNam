@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Engineering Ethics Project: Analysis of Boeing 737 MAX Accidents
+title: Engineering Ethics Project
 description: MAE 4300 Final Project
 image: /assets/images/boeing.jpg
 ---
