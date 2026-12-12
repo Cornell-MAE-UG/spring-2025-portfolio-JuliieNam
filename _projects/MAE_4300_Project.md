@@ -2,6 +2,7 @@
 layout: project
 title: Engineering Ethics Project
 description: MAE 4300 Final Project
+technologies: None used for this project
 image: /assets/images/boeing.jpg
 ---
 
