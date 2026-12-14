@@ -3,7 +3,7 @@ layout: project
 title: Small-Scale Wind Turbine Performance Project
 description: MAE 4272 Final Project
 technologies: [Fusion 360, LabView, 3D printing]
-image: /assets/images/3780_Robot_Picture.png
+image: /assets/images/wind-turbine.jpeg
 ---
 
 ## Project Overview
