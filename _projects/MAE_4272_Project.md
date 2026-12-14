@@ -24,7 +24,7 @@ We evaluated our wind turbine blade in the Big Blue wind tunnel at Cornell's Ups
 ![6412 Power Curves]({{ "/assets/images/MAE-4272-PowerCurves-1.png" | relative_url }}){: style="width: 600px"}
 _Figure 2. Power curves of NACA 6412 for all the chosen wind speeds_
 
-![NACA 4412 vs 6412 Power Curve({{ "/assets/images/MAE-4272-PowerCurves-2.png" | relative_url }}){: style="width: 600px"}
+![NACA 4412 vs 6412 Power Curve]({{ "/assets/images/MAE-4272-PowerCurves-2.png" | relative_url }}){: style="width: 600px"}
 _Figure 3. Power curves comparing NACA 4412 at 4.6 m/s and NACA 6412 at 4.78 m/s._
 
 ## My Contribution
